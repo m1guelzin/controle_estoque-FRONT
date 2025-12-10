@@ -16,7 +16,7 @@ const Header = ({}) => {
 function getStyles() {
   return {
     header: {
-      backgroundColor: "rgba(177, 16, 16, 1)",
+      backgroundColor: "rgba(14, 58, 71, 1)",
       width: "100%",
       height: "10vh",
       display: "flex",

@@ -368,8 +368,6 @@ export default function ModalDescription({
                 </Typography>
                 <Typography>Quantidade Total: {itemDetails.totalQuantity ?? "—"}</Typography>
                 <Typography>Estoque Mínimo: {itemDetails.minimumStock ?? "—"}</Typography>
-                <Typography>Número do SAP: {itemDetails.sapCode || "—"}</Typography>
-
 
                 <Box mt={3}>
                   {/* Campo 1: Quantidade */}

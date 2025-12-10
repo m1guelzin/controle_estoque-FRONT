@@ -112,7 +112,7 @@ function Itens() {
     handleFilter(newPage);
   };
   const handleItemDeleteSuccess = () => {
-    handleFilter(page); 
+    handleFilter(page);
   };
 
   const handleOpenModal = (itemId) => {
@@ -153,7 +153,7 @@ function Itens() {
   const idUser = localStorage.getItem("idUsuario");
 
   useEffect(() => {
-    document.title = "Itens | SENAI";
+    document.title = "Itens | Estoque";
     handleFilter(1);
     fetchCategories();
   }, []);
@@ -248,7 +248,7 @@ function Itens() {
         >
           <IconButton
             onClick={() => setDrawerOpen(true)}
-            sx={{ color: "#a31515" }}
+            sx={{ color: "rgba(14, 58, 80, 1)" }}
           >
             <MenuIcon />
           </IconButton>
@@ -279,7 +279,16 @@ function Itens() {
         </Box>
         {/* Chips para categorias selecionadas */}
         {selectedCategories && selectedCategories.length > 0 && (
-          <Box sx={{ display: 'flex', justifyContent: 'center', mt: 1, gap: 1, flexWrap: 'wrap', px: { xs: 2, sm: 0 } }}>
+          <Box
+            sx={{
+              display: "flex",
+              justifyContent: "center",
+              mt: 1,
+              gap: 1,
+              flexWrap: "wrap",
+              px: { xs: 2, sm: 0 },
+            }}
+          >
             {selectedCategories.map((cat) => (
               <Chip
                 key={cat.idCategory}
@@ -287,10 +296,20 @@ function Itens() {
                 onDelete={() => handleSelectCategory(cat)}
                 color="error"
                 variant="outlined"
-                sx={{ borderColor: '#A31515', color: '#A31515', fontWeight: 600 }}
+                sx={{
+                  borderColor: "rgba(14, 58, 80, 1)",
+                  color: "rgba(14, 58, 80, 1)",
+                  fontWeight: 600,
+                }}
               />
             ))}
-            <Button onClick={() => { setSelectedCategories([]); handleFilter(1); }} sx={{ ml: 1 }}>
+            <Button
+              onClick={() => {
+                setSelectedCategories([]);
+                handleFilter(1);
+              }}
+              sx={{ ml: 1 }}
+            >
               Limpar
             </Button>
           </Box>
@@ -301,7 +320,11 @@ function Itens() {
           open={drawerOpen}
           onClose={() => setDrawerOpen(false)}
           PaperProps={{
-            sx: { backgroundColor: "#a31515", color: "#fff", width: 240 },
+            sx: {
+              backgroundColor: "rgba(14, 58, 80, 1)",
+              color: "#fff",
+              width: 240,
+            },
           }}
         >
           <Typography sx={{ p: 2, fontWeight: "bold" }}>
@@ -366,9 +389,9 @@ function Itens() {
               onChange={handlePageChange}
               color="primary"
               sx={{
-                "& .MuiPaginationItem-root": { color: styles.senaiRed },
+                "& .MuiPaginationItem-root": { color: styles.PetroleumBlue },
                 "& .Mui-selected": {
-                  backgroundColor: styles.senaiRed,
+                  backgroundColor: styles.PetroleumBlue,
                   color: "white",
                 },
               }}
@@ -423,8 +446,7 @@ export default Itens;
 
 // Estilos Otimizados para Responsividade
 const styles = {
-  senaiRed: "#A31515",
-
+  PetroleumBlue: "#0e3a50",
   pageContainer: {
     minHeight: "100vh",
     display: "flex",
@@ -474,10 +496,10 @@ const styles = {
     overflow: "visible",
     padding: "18px",
     backgroundColor: "#fff",
-    transition: 'transform .22s ease, box-shadow .22s ease',
-    '&:hover': {
-      transform: 'translateY(-6px)',
-      boxShadow: '0 14px 30px rgba(0,0,0,0.18)'
+    transition: "transform .22s ease, box-shadow .22s ease",
+    "&:hover": {
+      transform: "translateY(-6px)",
+      boxShadow: "0 14px 30px rgba(0,0,0,0.18)",
     },
   },
 
@@ -495,8 +517,8 @@ const styles = {
     lineHeight: 1.3,
   },
   verMaisButton: {
-    backgroundColor: "rgba(177,16,16,1)",
-    "&:hover": { backgroundColor: "rgba(150,14,14,1)" },
+    backgroundColor: "rgba(14, 58, 80, 1)",
+    "&:hover": { backgroundColor: "rgba(24, 97, 133)" },
     color: "#fff",
     textTransform: "none",
     borderRadius: "18px",

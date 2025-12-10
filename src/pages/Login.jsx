@@ -244,7 +244,7 @@ function Login() {
 function getStyles() {
   return {
     container: {
-      backgroundImage: `url('/fundo.png')`,
+      backgroundImage: `url('/fundo.png')`, 
       backgroundSize: "cover",
       backgroundPosition: "center",
       backgroundRepeat: "no-repeat",
@@ -269,7 +269,7 @@ function getStyles() {
       maxWidth: "320px",
     },
     loginIconBox: {
-      backgroundColor: "rgba(255, 0, 0, 1)",
+      backgroundColor: "rgba(14, 58, 80, 1)",
       borderRadius: "50%",
       width: "50px",
       height: "50px",
@@ -300,7 +300,7 @@ function getStyles() {
           borderColor: "transparent",
         },
         "&.Mui-focused fieldset": {
-          borderColor: "rgba(255, 0, 0, 0.5)",
+          borderColor: "rgba(14, 58, 80, 1)",
           borderWidth: "1px",
         },
       },
@@ -313,7 +313,7 @@ function getStyles() {
         fontSize: "14px",
         color: "gray",
         "&.Mui-focused": {
-          color: "rgba(255, 0, 0, 1)",
+          color: "rgba(14, 58, 80, 1)",
         },
       },
     },
@@ -322,12 +322,12 @@ function getStyles() {
         border: "none",
         boxShadow: "none",
         "&:hover": {
-          backgroundColor: "rgba(200, 0, 0, 1)",
+          backgroundColor: "rgba(14, 58, 80, 1)",
         },
       },
       mt: 2,
       color: "white",
-      backgroundColor: "rgba(255, 0, 0, 1)",
+      backgroundColor: "rgba(14, 58, 80, 1)",
       width: "100%",
       height: 40,
       fontWeight: 600,
@@ -341,7 +341,7 @@ function getStyles() {
       fontSize: 13,
     },
     buttonCadastro: {
-      color: "rgba(255, 0, 0, 1)",
+      color: "rgba(14, 58, 80, 1)",
       backgroundColor: "transparent",
       fontWeight: "bold",
       fontSize: 13,
@@ -350,12 +350,12 @@ function getStyles() {
       textTransform: "none",
       "&:hover": {
         backgroundColor: "transparent",
-        color: "rgba(200, 0, 0, 1)",
+        color: "rgba(24, 97, 133)",
         textDecoration: "underline",
       },
     },
     buttonEsqueciSenha: {
-      color: "rgba(255, 0, 0, 1)",
+      color: "rgba(14, 58, 80, 1)",
       backgroundColor: "transparent",
       fontWeight: "bold",
       fontSize: 13,
@@ -364,7 +364,7 @@ function getStyles() {
       textTransform: "none",
       "&:hover": {
         backgroundColor: "transparent",
-        color: "rgba(200, 0, 0, 1)",
+        color: "rgba(24, 97, 133)",
         textDecoration: "underline",
       },
     },

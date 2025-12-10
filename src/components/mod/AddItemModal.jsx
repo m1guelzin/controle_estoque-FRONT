@@ -131,7 +131,6 @@ export default function AddItemModal({ open, onClose, idUser, onSuccess }) {
     }
 
     const payload = {
-      sapCode: formData.sapCode || "",
       name: formData.name || "",
       brand: formData.brand || "",
       description: formData.description || "",
@@ -225,7 +224,6 @@ export default function AddItemModal({ open, onClose, idUser, onSuccess }) {
           {/* Divisor 1: Informações Básicas */}
           <Typography variant="h6" mt={1} mb={1} color="#555" fontWeight="bold">Informações Básicas</Typography>
           <Divider sx={{ mb: 2 }} />
-          <TextField label="SAP Code" name="sapCode" fullWidth required variant="filled" value={formData.sapCode || ""} onChange={handleFormChange} margin="normal" />
           <TextField label="Nome" name="name" fullWidth required variant="filled" value={formData.name || ""} onChange={handleFormChange} margin="normal" />
           <TextField label="Marca" name="brand" fullWidth required variant="filled" value={formData.brand || ""} onChange={handleFormChange} margin="normal" />
           <TextField label="Descrição" name="description" fullWidth multiline rows={2} variant="outlined" value={formData.description || ""} onChange={handleFormChange} margin="normal" />

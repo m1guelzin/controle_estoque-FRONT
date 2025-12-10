@@ -315,7 +315,7 @@ function getStyles() {
                 "& fieldset": { borderColor: "transparent" },
                 "&:hover fieldset": { borderColor: "transparent" },
                 "&.Mui-focused fieldset": {
-                    borderColor: "rgba(255, 0, 0, 0.5)",
+                    borderColor: "rgba(14, 58, 80, 1)",
                     borderWidth: "1px",
                 },
             },
@@ -327,14 +327,14 @@ function getStyles() {
             "& .MuiInputLabel-root": {
                 fontSize: "15px",
                 color: "gray",
-                "&.Mui-focused": { color: "rgba(255, 0, 0, 1)" },
+                "&.Mui-focused": { color: "rgb(24, 97, 133)" },
             },
         },
         button: {
             mt: 2,
             mb: 1,
             color: "white",
-            backgroundColor: "rgba(255, 0, 0, 1)",
+            backgroundColor: "rgba(14, 58, 80, 1)",
             width: "100%",
             height: 40,
             fontWeight: 600,
@@ -344,13 +344,13 @@ function getStyles() {
             "&.MuiButton-root": {
                 border: "none",
                 boxShadow: "none",
-                "&:hover": { backgroundColor: "rgba(200, 0, 0, 1)" },
+                "&:hover": { backgroundColor: "rgb(24, 97, 133)" },
             },
         },
         linkButton: {
             textTransform: "none",
             fontSize: "14px",
-            color: "rgba(255, 0, 0, 1)",
+            color: "rgba(14, 58, 80, 1)",
             "&:hover": {
                 backgroundColor: "transparent",
                 textDecoration: "underline",
@@ -386,7 +386,7 @@ function getStyles() {
                 "& fieldset": { borderColor: "transparent" },
                 "&:hover fieldset": { borderColor: "transparent" },
                 "&.Mui-focused fieldset": {
-                    borderColor: "rgba(255, 0, 0, 0.5)",
+                    borderColor: "rgb(24, 97, 133)",
                     borderWidth: "1px",
                 },
             },
@@ -398,13 +398,13 @@ function getStyles() {
             "& .MuiInputLabel-root": {
                 fontSize: "15px",
                 color: "gray",
-                "&.Mui-focused": { color: "rgba(255, 0, 0, 1)" },
+                "&.Mui-focused": { color: "rgb(24, 97, 133)"},
             },
         },
         modalButton: {
             mt: 3,
             color: "white",
-            backgroundColor: "rgba(255, 0, 0, 1)",
+            backgroundColor: "rgba(14, 58, 80, 1)",
             width: "100%",
             height: 40,
             fontWeight: 600,
@@ -414,14 +414,14 @@ function getStyles() {
             "&.MuiButton-root": {
                 border: "none",
                 boxShadow: "none",
-                "&:hover": { backgroundColor: "rgba(200, 0, 0, 1)" },
+                "&:hover": { backgroundColor: "rgb(24, 97, 133)" },
             },
         },
         closeButton: {
             position: "absolute",
             right: 8,
             top: 8,
-            color: "rgba(255, 0, 0, 0.8)",
+            color: "rgba(14, 58, 80, 1)",
         },
     };
 }

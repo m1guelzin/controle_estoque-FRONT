@@ -17,7 +17,7 @@ const Footer = () => {
 function getStyles() {
   return {
     footerContainer: {
-      backgroundColor: "rgba(177, 16, 16, 1)",
+      backgroundColor: "rgba(14, 58, 71, 1)",
       width: "100%",
       display: "flex",
       flexDirection: "column",

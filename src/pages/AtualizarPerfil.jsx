@@ -99,7 +99,7 @@ function AtualizarPerfil() {
   );
 
   useEffect(() => {
-    document.title = "Atualizar Perfil | SENAI";
+    document.title = "Atualizar Perfil | Estoque";
 
     const idUsuario = localStorage.getItem("idUsuario");
 
@@ -616,7 +616,7 @@ function getStyles() {
         "& fieldset": { borderColor: "transparent" },
         "&:hover fieldset": { borderColor: "transparent" },
         "&.Mui-focused fieldset": {
-          borderColor: "rgba(255, 0, 0, 0.5)",
+          borderColor: "rgba(24, 97, 133)",
           borderWidth: "1px",
         },
       },
@@ -628,7 +628,7 @@ function getStyles() {
       "& .MuiInputLabel-root": {
         fontSize: "15px",
         color: "gray",
-        "&.Mui-focused": { color: "rgba(255, 0, 0, 1)" },
+        "&.Mui-focused": { color: "rgba(24, 97, 133)" },
       },
     },
     buttonContainer: {
@@ -641,7 +641,7 @@ function getStyles() {
     modalButton: {
       flexGrow: 1,
       color: "white",
-      backgroundColor: "rgba(255, 0, 0, 1)",
+      backgroundColor: "rgba(14, 58, 80, 1)",
       height: 40,
       fontWeight: 600,
       fontSize: 14,
@@ -650,20 +650,20 @@ function getStyles() {
       "&.MuiButton-root": {
         border: "none",
         boxShadow: "none",
-        "&:hover": { backgroundColor: "rgba(200, 0, 0, 1)" },
+        "&:hover": { backgroundColor: "rgba(24, 97, 133)" },
       },
       width: { xs: 'calc(50% - 5px)', sm: 'auto' }, 
     },
     deleteButton: {
       flexGrow: 1,
-      backgroundColor: "#dc3545",
+      backgroundColor: "rgba(14, 58, 80, 1)",
       color: "white",
       height: 40,
       fontWeight: 600,
       fontSize: 14,
       borderRadius: 8,
       textTransform: "none",
-      "&:hover": { backgroundColor: "#c82333" },
+      "&:hover": { backgroundColor: "rgba(24, 97, 133)" },
       width: { xs: 'calc(50% - 5px)', sm: 'auto' }, 
     },
     passwordSubmitButton: {
@@ -673,20 +673,20 @@ function getStyles() {
         fontWeight: 600,
         fontSize: { xs: 13, sm: 14 }, 
         color: "white",
-        backgroundColor: "rgba(255, 0, 0, 1)",
+        backgroundColor: "rgba(14, 58, 80, 1)",
         borderRadius: 8,
         textTransform: "none",
         "&.MuiButton-root": {
             border: "none",
             boxShadow: "none",
-            "&:hover": { backgroundColor: "rgba(200, 0, 0, 1)" },
+            "&:hover": { backgroundColor: "rgba(24, 97, 133)" },
         },
     },
     passwordButton: {
       width: "100%",
       textTransform: "none",
       fontSize: "14px",
-      color: "rgba(255, 0, 0, 1)",
+      color: "rgba(14, 58, 80, 1)",
       mt: -1, 
       mb: 1,
       "&:hover": {
@@ -700,7 +700,7 @@ function getStyles() {
       position: "absolute",
       right: 8,
       top: 8,
-      color: "rgba(255, 0, 0, 0.8)",
+      color: "rgba(24, 97, 133)",
     },
     modalWrapper: {
         position: "absolute",
@@ -744,18 +744,18 @@ function getStyles() {
       width: '100%',
     },
     confirmModalButtonCancel: {
-      backgroundColor: "#f5f5f5",
+      backgroundColor: "rgba(14, 58, 80, 1)",
       color: "#333",
       fontWeight: "bold",
       flexGrow: 1,
-      "&:hover": { backgroundColor: "#e0e0e0" },
+      "&:hover": { backgroundColor: "rgba(24, 97, 133)" },
     },
     confirmModalButtonConfirm: {
-      backgroundColor: "#dc3545",
+      backgroundColor: "rgba(14, 58, 80, 1)",
       color: "white",
       fontWeight: "bold",
       flexGrow: 1,
-      "&:hover": { backgroundColor: "#c82333" },
+      "&:hover": { backgroundColor: "rgba(24, 97, 133)" },
     },
   };
 }
