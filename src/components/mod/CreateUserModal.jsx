@@ -47,7 +47,7 @@ const getModalStyles = () => ({
 
 function CreateUserModal({ open, onClose, onSuccess, onAlert }) {
     const fieldStyles = getRegisterFieldStyles();
-    const PRIMARY_RED = "rgba(255, 0, 0, 1)"; 
+    const PetroleumBlue = "rgba(14, 58, 80, 1)"; 
     
     const [name, setName] = useState('');
     const [email, setEmail] = useState('');
@@ -258,7 +258,7 @@ function CreateUserModal({ open, onClose, onSuccess, onAlert }) {
                                     color: "gray",
                                 },
                                 "&.Mui-focused .MuiSelect-icon": {
-                                    color: PRIMARY_RED,
+                                    color: PetroleumBlue,
                                 }
                             }
                         }}
@@ -315,8 +315,8 @@ function CreateUserModal({ open, onClose, onSuccess, onAlert }) {
 }
 
 function getRegisterFieldStyles() {
-    const PRIMARY_RED = "rgba(255, 0, 0, 1)";
-    const FOCUS_RED_HALF = "rgba(255, 0, 0, 0.5)";
+    const PetroleumBlue = "rgba(14, 58, 80, 1)";
+    const FocusPetroleumBlue = "rgb(24, 97, 133)";
     
     const desktopHeight = 30; 
     const desktopFontSize = 14;
@@ -329,10 +329,10 @@ function getRegisterFieldStyles() {
         "&.MuiButton-root": {
             border: "none",
             boxShadow: "none",
-            "&:hover": { backgroundColor: "rgba(200, 0, 0, 1)" },
+            "&:hover": { backgroundColor: "rgba(14, 58, 80, 1)" },
         },
         color: "white",
-        backgroundColor: PRIMARY_RED,
+        backgroundColor: PetroleumBlue,
         height: desktopHeight, 
         fontWeight: 600,
         fontSize: desktopFontSize,
@@ -350,7 +350,7 @@ function getRegisterFieldStyles() {
                 "& fieldset": { borderColor: "transparent" },
                 "&:hover fieldset": { borderColor: "transparent" },
                 "&.Mui-focused fieldset": {
-                    borderColor: FOCUS_RED_HALF,
+                    borderColor: FocusPetroleumBlue,
                     borderWidth: "1px",
                 },
             },
@@ -363,7 +363,7 @@ function getRegisterFieldStyles() {
                 fontSize: "14px",
                 color: "gray",
                 "&.Mui-focused": {
-                    color: PRIMARY_RED,
+                    color: PetroleumBlue,
                 },
             },
         },
@@ -393,8 +393,8 @@ function getRegisterFieldStyles() {
             width: { xs: 'calc(50% - 4px)', sm: 'auto' }, 
             mt: 0, 
             
-            border: `1px solid ${PRIMARY_RED}`,
-            color: PRIMARY_RED,
+            border: `1px solid ${PetroleumBlue}`,
+            color: PetroleumBlue,
             backgroundColor: 'transparent',
             fontWeight: 600,
             borderRadius: '8px', 
@@ -403,7 +403,7 @@ function getRegisterFieldStyles() {
 
             '&:hover': {
                 backgroundColor: 'rgba(255, 0, 0, 0.04)',
-                border: `1px solid ${PRIMARY_RED}`,
+                border: `1px solid ${PetroleumBlue}`,
             }
         },
     };

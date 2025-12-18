@@ -31,7 +31,6 @@ function getStyles() {
       width: { xs: 20, sm: 30 },
       height: { xs: 20, sm: 30 },
       borderRadius: "50%",
-      backgroundColor: "darkred",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",

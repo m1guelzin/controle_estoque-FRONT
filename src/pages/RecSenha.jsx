@@ -181,7 +181,7 @@ function getStyles() {
           borderColor: "transparent",
         },
         "&.Mui-focused fieldset": {
-          borderColor: "rgba(255, 0, 0, 0.5)",
+          borderColor: "rgba(14, 58, 80, 1)",
           borderWidth: "1px",
         },
       },
@@ -194,7 +194,7 @@ function getStyles() {
         fontSize: "14px",
         color: "gray",
         "&.Mui-focused": {
-          color: "rgba(255, 0, 0, 1)",
+          color: "rgba(14, 58, 80, 1)",
         },
       },
     },
@@ -203,12 +203,12 @@ function getStyles() {
         border: "none",
         boxShadow: "none",
         "&:hover": {
-          backgroundColor: "rgba(200, 0, 0, 1)",
+          backgroundColor: "rgb(24, 97, 133)",
         },
       },
       mt: 2,
       color: "white",
-      backgroundColor: "rgba(255, 0, 0, 1)",
+      backgroundColor: "rgba(14, 58, 80, 1)",
       width: '100%',
       height: 40,
       fontWeight: 600,

@@ -30,8 +30,8 @@ const modalStyle = {
 };
 
 const primaryButtonStyles = {
-  backgroundColor: "#A31515",
-  "&:hover": { backgroundColor: "#7c0f0f" },
+  backgroundColor: "rgba(14, 58, 80, 1)",
+  "&:hover": { backgroundColor: "rgb(24, 97, 133)" },
 };
 
 // Placeholder para o seu CustomModal importado
@@ -217,7 +217,7 @@ export default function AddItemModal({ open, onClose, idUser, onSuccess }) {
           onSubmit={handleSubmit}
           sx={{ ...modalStyle, maxHeight: "90vh", overflowY: "auto" }}
         >
-          <Typography variant="h5" fontWeight="bold" textAlign="center" mb={3} color="#A31515">
+          <Typography variant="h5" fontWeight="bold" textAlign="center" mb={3} color="rgba(14, 58, 80, 1)">
             Adicionar Novo Item
           </Typography>
 
@@ -499,11 +499,11 @@ export default function AddItemModal({ open, onClose, idUser, onSuccess }) {
           {/* Divisor 4: Imagem */}
           <Typography variant="h6" mt={3} mb={1} color="#555" fontWeight="bold">Imagem</Typography>
           <Divider sx={{ mb: 2 }} />
-          <Box sx={{ border: "2px dashed #ccc", borderRadius: "8px", p: 2, textAlign: "center", mt: 2, mb: 2, transition: "0.3s", "&:hover": { borderColor: "#A31515", backgroundColor: "#fef8f8" }, }}>
+          <Box sx={{ border: "2px dashed #ccc", borderRadius: "8px", p: 2, textAlign: "center", mt: 2, mb: 2, transition: "0.3s", "&:hover": { borderColor: "rgb(24, 97, 133)", backgroundColor: "#fef8f8" }, }}>
             <Typography variant="subtitle2" sx={{ mb: 1, color: "#555", fontWeight: 500 }}>Imagem do item (Opcional)</Typography>
-            <label htmlFor="upload-image" style={{ display: "inline-block", padding: "8px 16px", backgroundColor: "#A31515", border: "1px solid #A31515", borderRadius: "6px", cursor: "pointer", fontWeight: "500", color: "#fff", transition: "all 0.3s", }} onMouseOver={(e) => (e.target.style.backgroundColor = "#7c0f0f")} onMouseOut={(e) => (e.target.style.backgroundColor = "#A31515")}>
+            <label htmlFor="upload-image" style={{ display: "inline-block", padding: "8px 16px", backgroundColor: "rgba(14, 58, 80, 1)", border: "1px solid rgba(14, 58, 80, 1)", borderRadius: "6px", cursor: "pointer", fontWeight: "500", color: "#fff", transition: "all 0.3s", }} onMouseOver={(e) => (e.target.style.backgroundColor = "rgb(24, 97, 133)")} onMouseOut={(e) => (e.target.style.backgroundColor = "rgba(14, 58, 80, 1)")}>
               {imagem ? "Alterar Imagem" : "Selecionar Imagem"}
-              <span style={{ fontWeight: "bold", marginLeft: '8px' }}>+</span>
+
             </label>
             <input id="upload-image" type="file" accept="image/*" onChange={handleFileChange} style={{ display: "none" }} />
             <Typography variant="caption" sx={{ display: "block", mt: 1, color: "#777" }}>Máximo suportado 5MB</Typography>
